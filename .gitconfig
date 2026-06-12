@@ -1,0 +1,18 @@
+[user]
+	name = coderhzy
+	email = raven324510@gmail.com
+[core]
+	autocrlf = input
+	editor = code --wait
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[color]
+	ui = auto
+[alias]
+	st = status -sb
+	co = checkout
+	br = branch
+	cm = commit -m
+	lg = log --oneline --graph --decorate --all
